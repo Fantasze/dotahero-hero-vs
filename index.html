@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0a0e16" />
+  <title>DOTAHERO · HERO VS</title>
+  <script type="module" crossorigin src="./assets/index-C8dq71wT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-SKSINcrk.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">D<span>H</span></span><span>DOTAHERO <b>/</b> LAB</span></div>
+      <div class="top-actions"><span class="demo-pill"><i></i> PLAYABLE DEMO</span><button id="share" class="ghost small">复制配置链接</button></div>
+    </header>
+    <section class="intro">
+      <div class="eyebrow">BUILD YOUR MATCHUP <span>01 / 02</span></div>
+      <h1>谁的出装<span>更胜一筹？</span></h1>
+      <p>选两名英雄，给他们装备，再看看数据如何改写这场对决。</p>
+    </section>
+    <section class="arena" aria-label="英雄对比">
+      <article class="fighter fighter-a" id="panel-a"></article>
+      <div class="vs-emblem" aria-hidden="true">VS</div>
+      <article class="fighter fighter-b" id="panel-b"></article>
+    </section>
+    <section class="analysis" id="analysis" aria-live="polite"></section>
+    <footer><span>DOTAHERO LAB · 数据来源 OpenDota</span><span>试算仅含基础属性与装备面板；技能、主动效果、暴击、闪避、距离与操作不纳入胜负推算。</span></footer>
+  </main>
+  <dialog id="picker" class="picker"><div class="picker-head"><div><div class="eyebrow">HERO ROSTER</div><h2>选择英雄</h2></div><button class="close" id="close-picker" aria-label="关闭">×</button></div><input id="hero-search" type="search" placeholder="搜索英雄英文名…" autocomplete="off" /><div class="hero-grid" id="hero-grid"></div></dialog>
+</body>
+</html>
